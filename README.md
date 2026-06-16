@@ -1,6 +1,6 @@
-# reimbursement_form_app
+# akhdani-tech-test-flutter-app
 
-A new Flutter project.
+simple flutter app for a technical test for applying to PT. Akhdani Reka Solusi
 
 ## Getting Started
 
