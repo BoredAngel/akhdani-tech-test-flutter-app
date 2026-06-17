@@ -1,19 +1,60 @@
-# akhdani-tech-test-flutter-app
+# Akhdani WorkHub
 
-simple flutter app for a technical test for applying to PT. Akhdani Reka Solusi
+Akhdani WorkHub is a simple reimbursement form app made with Flutter.  
+This project was created for a technical test and includes a small backend API for login and reimbursement data.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Login page
+- Meal reimbursement form
+- Save reimbursement data
+- Pending sync page when data cannot be sent yet
+- Local backend API using Express and SQLite
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Node.js
+- Express.js
+- SQLite
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
 
+### Backend
 
+Go to the backend folder and install the packages.
+
+```bash
+cd backend
+npm install
+npm run dev
+```
+
+The backend will run on:
+
+```bash
+http://localhost:3000
+```
+
+### Flutter App
+
+Install Flutter packages and run the app.
+
+```bash
+flutter pub get
+flutter run
+```
+
+For Android emulator, the app uses this API URL by default:
+
+```bash
+http://10.0.2.2:3000
+```
+
+## Default Account
+
+```txt
+username: admin
+password: admin123
+```
